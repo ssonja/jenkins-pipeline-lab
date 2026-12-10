@@ -1,4 +1,4 @@
-!/bin/sh
+#!/bin/sh
 
 # My first application for Jenkins CI/CD
 
