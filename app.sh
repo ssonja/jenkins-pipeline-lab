@@ -6,7 +6,7 @@ echo "================================"
 echo "Hello from my Jenkins application!"
 echo "================================"
 
-echo "Application version: 1.1.0"
+echo "Application version: 1.2.0"
 echo "Running on: $(uname -s)"
 echo "Current date: $(date)"
 
